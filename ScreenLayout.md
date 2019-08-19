@@ -1,5 +1,5 @@
 
-![System](https://github.com/PartnerRobotChallengeVirtual/human-navigation-unity/wiki/images/human-navi-screen.jpg)
+![System](https://github.com/RoboCupatHomeSim/human-navigation-unity/wiki/images/human-navi-screen.jpg)
 
 1. Status information
 This panel displays the number of attempts and the remaining time.

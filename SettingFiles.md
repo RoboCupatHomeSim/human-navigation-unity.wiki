@@ -3,7 +3,7 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / HumanNavi / HumanNaviScore.json
 
 For configuration files of SIGVerse please refer to the following website.  
-https://github.com/PartnerRobotChallengeVirtual/common-unity/wiki/SettingFiles
+https://github.com/RoboCupatHomeSim/common-unity/wiki/SettingFiles
 
 # HumanNaviConfig.json
 <table>
