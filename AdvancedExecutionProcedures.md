@@ -22,7 +22,7 @@ The number (i.e. '#01') denote the layout of graspable objects.
 1. Modification of layout of furniture
     - Add/duplicate/delete GameObjects under the "RoomLayout/Furniture".  
 Basically, prefabs of furniture objects are in the "Assets/Competition/HumanNavi/Models/Furniture" and "Assets/Competition/HumanNavi/Prefabs/Furniture".
-    - Set a unique GameObject name. The name should consist of a label name and an ID number (e.g. "door_01").
+    - Set a unique GameObject name. The name should consist of a label name and an ID number (e.g. "door#01").
     - Set "Furniture" tag.
 
 1. Setup of graspable objects
@@ -30,7 +30,7 @@ Basically, prefabs of furniture objects are in the "Assets/Competition/HumanNavi
 Prefabs of graspable objects are in the "Assets/Competition/HumanNavi/Prefabs/Graspables".  
 The graspable object have 'Rigidbody', 'Interactable(Script)', 'Human Navi Throwable(Script)', 'Velocity Estimator(Script)', and a 'Graspables' tag.
     - Change positons and orientation of the GameObject.
-    - Set a unique GameObject name. The name should consist of a label name and ID number (e.g. "pink_cup_01").
+    - Set a unique GameObject name. The name should consist of a label name and ID number (e.g. "pink_cup#01").
 
 1. Setup of destination candidates
     - Duplicate the GameObject such as 'LayoutX#01/Destinations/destination#01'.  
